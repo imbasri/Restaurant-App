@@ -1,0 +1,8 @@
+========== STRUK PESANAN ==========
+Waktu: Sun Jun 07 15:10:49 WIB 2026
+Nasi Kebuli - Rp20000.0
+Jus Alpukat - Rp12000.0
+Menu10 - Rp10000.0 (diskon 10.0%) -> Rp9000.0
+TOTAL BAYAR: Rp41000.0
+===================================
+

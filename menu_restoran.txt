@@ -1,0 +1,3 @@
+Makanan|Nasi Kebuli|20000.00|Betawi
+Minuman|Jus Alpukat|12000.00|Dingin
+Diskon|Menu10|10000.00|10.00
